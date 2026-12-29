@@ -46,8 +46,10 @@ na otázku, kterou portál neumí: **co je nového a od kdy**.
 ## Aktualizace
 
 `scripts/update.sh` zkopíruje nové snímky z běžící pipeline, přegeneruje
-`CHANGES.md` a `STAV.md`, a když se něco změnilo, udělá commit a push.
-Beze změny = ticho a `rc 0`.
+`CHANGES.md` a `STAV.md`, a commit + push udělá, když se některý sledovaný
+soubor změnil. Každý běh zapíše nové razítko měření — commit je tedy i
+heartbeat, že monitor žije. Do chatu ale promluví jen tehdy, když přibyl
+snímek nebo se změnil stav zdroje; jinak mlčí.
 
 ```
 /usr/bin/python3 scripts/build_changes.py
