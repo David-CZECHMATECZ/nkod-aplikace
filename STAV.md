@@ -1,12 +1,12 @@
 # Stav zdroje
 
-Měřeno: 2026-12-29 12:52
+Měřeno: 2026-12-29 12:55
 
 | # | Test | Kód | Čas | Poznámka |
 |---|------|-----|-----|----------|
 | 1 | `/` | 200 | 0.4 s | - |
 | 2 | `/aplikace` | 504 | 30.6 s | OriginTimeout (Azure Front Door) |
-| 3 | `/sparql` | bez odpovědi | 27.3 s | TimeoutError |
+| 3 | `/sparql` | bez odpovědi | 27.1 s | TimeoutError |
 
 | # | Co | Hodnota |
 |---|----|---------|
