@@ -1,0 +1,24 @@
+{
+ "crawl_date": "2026-11-12",
+ "baseline": false,
+ "added": [
+  {
+   "title": "SoudyApp.cz",
+   "desc": "Hledání a přehledy v rozhodnutích českých soudů zdarma. SoudyApp každou noc přebírá rozhodnutí okresních, krajských a vrchních soudů z otevřených dat Ministerstva spravedlnosti a doplňuje je rozhodnutími Nejvyššího soudu, Nejvyššího správního soudu a Ústavního soudu. Rozhodnutí zpracovává a nabízí v nich rozšířené hledání podle paragrafu, spisové značky nebo slov. Z textu doplňuje údaje, které zdroj neuvádí (výsledek řízení, typ sporu, citovaná ustanovení a judikaturu), a nabízí přehledy soudů a ověření citací v podání.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/68",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F68",
+   "url": "https://aplikace.soudyapp.cz",
+   "domena": "aplikace.soudyapp.cz",
+   "app_id": "68",
+   "stav": "Funkční",
+   "tema": "Spravedlnost, právní systém a veřejná bezpečnost",
+   "platforma": "Web",
+   "typ": "Zdarma",
+   "datum_publikovani": "2026-11-11",
+   "datum_posledni_upravy": "2026-11-11",
+   "first_seen": "2026-11-12"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

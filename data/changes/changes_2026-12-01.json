@@ -1,0 +1,24 @@
+{
+ "crawl_date": "2026-12-01",
+ "baseline": false,
+ "added": [
+  {
+   "title": "ChristmasWanders – vlaky mezi vánočními trhy",
+   "desc": "ChristmasWanders je anglicky psaný průvodce vánočními trhy v Evropě. Na mapě si zvolíte výchozí město a uvidíte vlaky, které ten den jedou do dalších měst s vánočním trhem. Z Prahy jsou to například vlaky do Brna nebo do Drážďan, s časy odjezdu a příjezdu, nejrychlejším spojením a posledním vlakem zpět. České jízdní řády pocházejí z otevřených dat Správy železnic (CIS JŘ), která každou noc načítáme do vlastního vyhledávače spojení jako soubor GTFS připravený projektem JrUtil. Pod jízdním řádem je uveden zdroj dat.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/75",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F75",
+   "url": "https://christmaswanders.com/map/?base=prague-christmas-market",
+   "domena": "christmaswanders.com",
+   "app_id": "75",
+   "stav": "Funkční",
+   "tema": "Doprava",
+   "platforma": "Web",
+   "typ": "Zdarma",
+   "datum_publikovani": "2026-11-30",
+   "datum_posledni_upravy": "2026-11-30",
+   "first_seen": "2026-12-01"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

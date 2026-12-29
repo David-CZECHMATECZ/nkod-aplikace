@@ -1,0 +1,30 @@
+{
+ "crawl_date": "2026-11-27",
+ "baseline": false,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "app_id": "20",
+   "title": "Katalog služeb veřejné správy",
+   "desc": "Webová aplikace umožňující prohlížení dat v katalogu služeb veřejné správy.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/20",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F20",
+   "url": "https://app.powerbi.com/view?r=eyJrIjoiMzRlYjc0ZGEtMTVkNi00MmE2LWI5YWMtMmJmYmM3YTM3MWRhIiwidCI6IjViNmI4NWNkLTQ0ZWYtNGQ2Ni04NmQ0LTYwM2RkMjE2MDc4MCIsImMiOjl9",
+   "domena": "app.powerbi.com",
+   "stav": "Funkční",
+   "tema": "Vláda a veřejný sektor",
+   "platforma": "Web",
+   "typ": "Zdarma",
+   "datum_publikovani": "2024-02-08",
+   "datum_posledni_upravy": "2026-11-25",
+   "first_seen": "2026-10-04",
+   "fields": [
+    "datum_posledni_upravy"
+   ],
+   "old": {
+    "datum_posledni_upravy": "2026-11-12"
+   }
+  }
+ ]
+}

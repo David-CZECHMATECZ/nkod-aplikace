@@ -1,0 +1,24 @@
+{
+ "crawl_date": "2026-11-20",
+ "baseline": false,
+ "added": [
+  {
+   "title": "RareCar – jak vzácné je vaše auto?",
+   "desc": "RareCar ukazuje, kolik stejných aut jezdí v Česku podle značky, modelu, ročníku a barvy. Každý model má vlastní stránku s podílem neúspěšných STK ve srovnání s auty stejného stáří a nejčastějšími závadami. Na webu jsou také datové články a denní hra „Víc, nebo míň?“. Zdarma, bez registrace a bez SPZ. Srovnání s Finskem, Spojeným královstvím, Nizozemskem, Estonskem, Německem, Švýcarskem a Dánskem. Použitá data: Registr silničních vozidel (Ministerstvo dopravy) a data z technických prohlídek (STK). Autor: BR Entertainment (Finsko), kontakt: info@rarecar.eu.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/72",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F72",
+   "url": "https://rarecar.eu/cz/",
+   "domena": "rarecar.eu",
+   "app_id": "72",
+   "stav": "Funkční",
+   "tema": "Doprava",
+   "platforma": "Web",
+   "typ": "Zdarma",
+   "datum_publikovani": "2026-11-19",
+   "datum_posledni_upravy": "2026-11-19",
+   "first_seen": "2026-11-20"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

@@ -1,0 +1,40 @@
+{
+ "crawl_date": "2026-11-24",
+ "baseline": false,
+ "added": [
+  {
+   "title": "DomovProRodice.cz – domovy pro seniory v celé ČR",
+   "desc": "Mapa a katalog všech domovů pro seniory, domovů se zvláštním režimem, odlehčovacích služeb a týdenních stacionářů v Česku. Základem je registr poskytovatelů sociálních služeb MPSV, který přebíráme každý týden. Doplňujeme ho o údaje z webů a dokumentů jednotlivých domovů. Na webu najdete i průvodce pro rodiny, například co dělat při propuštění z nemocnice nebo jak požádat o příspěvek na péči.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/74",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F74",
+   "url": "https://domovprorodice.cz",
+   "domena": "domovprorodice.cz",
+   "app_id": "74",
+   "stav": "Funkční",
+   "tema": "Zdraví",
+   "platforma": "Web",
+   "typ": "Částečně Placená",
+   "datum_publikovani": "2026-11-23",
+   "datum_posledni_upravy": "2026-11-23",
+   "first_seen": "2026-11-24"
+  },
+  {
+   "title": "Hlídač POR",
+   "desc": "Hlídač POR je webová aplikace využívající otevřená data Registru přípravků na ochranu rostlin, který vede Ústřední kontrolní a zkušební ústav zemědělský (ÚKZÚZ). Aplikace automaticky porovnává denně aktualizované údaje registru a upozorňuje uživatele na změny týkající se konkrétních přípravků na ochranu rostlin. Sleduje zejména změny v povolených použitích, maximálních dávkách, ochranných lhůtách, platnosti povolení a termínech pro uvádění na trh, doprodej a použití zásob. Uživatelé mohou vytvářet vlastní seznamy sledovaných přípravků, zobrazovat historii změn a dostávat upozornění prostřednictvím aplikace, e-mailu nebo dalších komunikačních kanálů. Aplikace je určena především zemědělským podnikům, agronomům, odborným poradcům a distributorům přípravků na ochranu rostlin.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/73",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F73",
+   "url": "https://hlidacpor.zoradata.app",
+   "domena": "hlidacpor.zoradata.app",
+   "app_id": "73",
+   "stav": "Funkční",
+   "tema": "Zemědělství, rybolov, lesnictví a výživa",
+   "platforma": "Web",
+   "typ": "Částečně Placená",
+   "datum_publikovani": "2026-11-23",
+   "datum_posledni_upravy": "2026-11-23",
+   "first_seen": "2026-11-24"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

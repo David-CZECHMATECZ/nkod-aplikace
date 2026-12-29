@@ -1,0 +1,18 @@
+#,datum,app_id,aplikace,tema,platforma,stav,url
+1,2026-11-02,65,GetStat – analýza veřejných zakázek ve stavebnictví,Hospodářství a finance,Web,Funkční,https://getstat.app/countries/czech-republic
+2,2026-11-10,66,El Vínculo,Hospodářství a finance,Web,Funkční,https://el-vinculo.com/cs
+3,2026-11-10,67,Než to podepíšeš,Hospodářství a finance,Web,Funkční,https://neztopodepises.cz/
+4,2026-11-12,68,SoudyApp.cz,"Spravedlnost, právní systém a veřejná bezpečnost",Web,Funkční,https://aplikace.soudyapp.cz
+5,2026-11-13,71,Městomat,"Vzdělávání, kultura a sport",Web,Funkční,https://mestomat.cz
+6,2026-11-13,69,Pracigo – Pracovní nabídky v Česku s oficiální mzdovou referencí (ČSÚ),Hospodářství a finance,Web,Funkční,https://pracigo.com
+7,2026-11-13,70,Prohlížeč otevřených dat,Vláda a veřejný sektor,Web,Funkční,https://nastroje.egdilna.cz/opendata
+8,2026-11-20,72,RareCar – jak vzácné je vaše auto?,Doprava,Web,Funkční,https://rarecar.eu/cz/
+9,2026-11-24,74,DomovProRodice.cz – domovy pro seniory v celé ČR,Zdraví,Web,Funkční,https://domovprorodice.cz
+10,2026-11-24,73,Hlídač POR,"Zemědělství, rybolov, lesnictví a výživa",Web,Funkční,https://hlidacpor.zoradata.app
+11,2026-12-01,75,ChristmasWanders – vlaky mezi vánočními trhy,Doprava,Web,Funkční,https://christmaswanders.com/map/?base=prague-christmas-market
+12,2026-12-04,77,Road.me – kalkulačka nákladů cesty a plánovač tras po Evropě,Doprava,iOS,Funkční,https://road.me/calculator/
+13,2026-12-12,78,Agro GPS – digitální evidence prací na poli,"Zemědělství, rybolov, lesnictví a výživa",iOS,Funkční,https://agrogps.eu/cs/
+14,2026-12-12,80,Česká otevřená data pro AI asistenty (MCP server),Vláda a veřejný sektor,Web,Funkční,https://czech-open-data.hathoriel.workers.dev/mcp
+15,2026-12-12,82,GetStat – analýza veřejných zakázek v Česku,Hospodářství a finance,Web,Funkční,https://getstat.app/countries/czech-republic
+16,2026-12-12,81,Helpvio – vyhledávač sociálních služeb,Zdraví,Web,Funkční,https://www.helpvio.cz
+17,2026-12-12,79,Parcel GPS – katastrální parcely na mapě,Regiony a města,iOS,Funkční,https://www.parcelgps.com/cs

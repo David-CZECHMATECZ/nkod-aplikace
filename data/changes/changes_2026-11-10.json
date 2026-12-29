@@ -1,0 +1,40 @@
+{
+ "crawl_date": "2026-11-10",
+ "baseline": false,
+ "added": [
+  {
+   "title": "El Vínculo",
+   "desc": "El Vínculo je B2B SaaS platforma, která využívá umělou inteligenci a otevřená data o veřejných zakázkách. Pro Českou republiku zpracovává otevřená data Věstníku veřejných zakázek (VVZ) a evropského TED s denní aktualizací. Celkem pokrývá více než 35 zemí, přes 50 milionů analyzovaných smluv a přes 3 miliony firem v databázi. Hlavní funkce: - Vyhledávač zakázek se sémantickým vyhledáváním: zakázky najdete popisem toho, co vaše firma dělá, bez znalosti kódů CPV. - Denní e-mailová upozornění na nové zakázky podle profilu vaší firmy. - Analýza trhu: historie zadaných zakázek a nabídkových cen, kdo vyhrává, za jakou cenu a kteří zadavatelé nakupují, s profily konkurentů a zadavatelů. - Analýza zadávací dokumentace s AI: chat, který čte zadávací dokumentaci a odpovídá na otázky o požadavcích, kvalifikaci, hodnoticích kritériích a lhůtách. - Pomoc při zpracování technické části nabídky: kontrola, hodnocení podle kritérií zadávací dokumentace a vylepšení jednotlivých částí s AI (pro španělské zakázky). Pro firmy a podnikatele, kteří se účastní veřejných zakázek, poradce v oblasti zadávání a obchodní týmy prodávající veřejnému sektoru (B2G). Rozhraní je v češtině, aplikace funguje ve 31 jazycích. Bezplatný tarif bez platební karty a placené tarify pro firmy, registrace za 2 minuty.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/66",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F66",
+   "url": "https://el-vinculo.com/cs",
+   "domena": "el-vinculo.com",
+   "app_id": "66",
+   "stav": "Funkční",
+   "tema": "Hospodářství a finance",
+   "platforma": "Web",
+   "typ": "Částečně Placená",
+   "datum_publikovani": "2026-11-09",
+   "datum_posledni_upravy": "2026-11-09",
+   "first_seen": "2026-11-10"
+  },
+  {
+   "title": "Než to podepíšeš",
+   "desc": "Analýza lokalit celého Česka. Ke každé lokalitě: spádové školy a přijímání do škol, lékaři, kteří berou nové pacienty, daň z nemovitosti, územní plán, záplavy a hluk. K tomu odhady z vlastních modelů: kolik lidí projde ulicí, dojezd na pohotovost v minutách a kupní síla okolí apod.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/67",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F67",
+   "url": "https://neztopodepises.cz/",
+   "domena": "neztopodepises.cz",
+   "app_id": "67",
+   "stav": "Funkční",
+   "tema": "Hospodářství a finance",
+   "platforma": "Web",
+   "typ": "Zdarma",
+   "datum_publikovani": "2026-11-09",
+   "datum_posledni_upravy": "2026-11-09",
+   "first_seen": "2026-11-10"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

@@ -1,0 +1,24 @@
+{
+ "crawl_date": "2026-12-04",
+ "baseline": false,
+ "added": [
+  {
+   "title": "Road.me – kalkulačka nákladů cesty a plánovač tras po Evropě",
+   "desc": "Road.me je bezplatná webová kalkulačka nákladů cesty a plánovač tras pro cesty autem po Evropě, doplněná o aplikaci pro iPhone a Android. Ukazuje jednu cenu za celou jízdu: palivo nebo nabíjení, mýtné, dálniční známky, trajekty, mosty a tunely, nízkoemisní zóny a městské poplatky. Mýto se počítá ve 24 evropských zemích. Podporuje osobní auto, elektromobil, obytný vůz, auto s karavanem a motocykl. Porovnává trasy podle ceny a času a řadí zastávky do nejkratšího pořadí. V Česku Road.me používá tato otevřená data: průměrné spotřebitelské ceny pohonných hmot od Českého statistického úřadu (datová sada CENPHMT, týdenní řada v NKOD), ze které počítá cenu paliva pro cestu přes ČR, a dopravní data Ředitelství silnic a dálnic ČR z Národního dopravního informačního centra (NDIC, DATEX II) a z NTIC (doby jízdy z floating car dat). Z nich zobrazí uzavírky, práce na silnicích a zdržení na trase a umí je objet. Ceny dálničních známek (edalnice.gov.cz) jsou zadány ručně podle ceníku, nejsou z otevřených dat. Trasy se počítají pomocí Valhalla nad daty OpenStreetMap, mapa používá MapLibre GL JS. Web je v 6 jazycích (angličtina, norština, němčina, švédština, dánština, finština), aplikace ve 24 jazycích. Aplikaci provozuje GOWME AS (Norsko). Výpočty provádí Road.me, nikoli poskytovatelé dat.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/77",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F77",
+   "url": "https://road.me/calculator/",
+   "domena": "road.me",
+   "app_id": "77",
+   "stav": "Funkční",
+   "tema": "Doprava",
+   "platforma": "iOS",
+   "typ": "Částečně Placená",
+   "datum_publikovani": "2026-12-03",
+   "datum_posledni_upravy": "2026-12-03",
+   "first_seen": "2026-12-04"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

@@ -1,0 +1,24 @@
+{
+ "crawl_date": "2026-11-02",
+ "baseline": false,
+ "added": [
+  {
+   "title": "GetStat – analýza veřejných zakázek ve stavebnictví",
+   "desc": "GetStat propojuje stavební veřejné zakázky s deseti lety veřejných výdajů. Spojuje oznámení z TED s Registrem smluv, registrem ARES a dotačním systémem IS ReD: 12 486 oznámení, 1 318 dodavatelů, 601 362 jedinečných veřejných smluv a 744 dotačních historií. Výsledkem jsou přehledné datové sady v Excelu (zadavatelé, dodavatelé, hodnoty zakázek, konkurence) s listem metodiky a zdrojů. Obsahuje pouze firmy a veřejné instituce, žádné osobní údaje. Ke každé sadě je zdarma ukázka.",
+   "iri": "https://data.gov.cz/zdroj/registrované-aplikace/65",
+   "nkod_url": "https://data.gov.cz/detail-aplikace?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fregistrovan%C3%A9-aplikace%2F65",
+   "url": "https://getstat.app/countries/czech-republic",
+   "domena": "getstat.app",
+   "app_id": "65",
+   "stav": "Funkční",
+   "tema": "Hospodářství a finance",
+   "platforma": "Web",
+   "typ": "Částečně Placená",
+   "datum_publikovani": "2026-11-01",
+   "datum_posledni_upravy": "2026-11-01",
+   "first_seen": "2026-11-02"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}
