@@ -56,6 +56,16 @@ snímek nebo se změnil stav zdroje; jinak mlčí.
 /usr/bin/python3 scripts/stav_zdroje.py
 ```
 
+### Co běží a co ne (stav 31. 12. 2026)
+
+Crawler, který plnil snímky, ani klon, ze kterého `update.sh` kopíruje
+(`/home/ubuntu/projects/04_crawls/10_data.gov.cz`), na současném stroji
+neexistují — série snímků proto končí 14. 12. 2026 a sama se neobnoví.
+Denně ale běží **měření stavu zdroje** (`scripts/stav_zdroje.py`) přes cron
+Lucy: přepíše `STAV.md` a commitne, takže razítko v `STAV.md` je i nadále
+heartbeat. Snímky se doplní, až bude crawler znovu spuštěný a zdroj
+`/aplikace` bude odpovídat.
+
 ## Licence
 
 | # | Co | Licence |
